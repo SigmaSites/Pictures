@@ -537,7 +537,7 @@
         panelEl.innerHTML =
             '<div style="font-weight:bold;margin-bottom:6px;">Eigene Musik</div>' +
             '<button id="mp_file_btn" style="width:100%;cursor:pointer;padding:5px;margin-bottom:6px;">📁 Datei hochladen</button>' +
-            '<input id="mp_file" type="file" accept="audio/*" style="display:none;">' +
+            '<input id="mp_file" type="file" accept="audio/*,.m4a,.mp3,.wav,.ogg,.oga,.opus,.flac,.aac,.weba,.mp4" style="display:none;">' +
             '<div style="display:flex;gap:4px;margin-bottom:6px;">' +
               '<input id="mp_url" type="text" placeholder="Link zu mp3/ogg/wav" style="flex:1;min-width:0;padding:4px;">' +
               '<button id="mp_url_btn" style="cursor:pointer;padding:4px 8px;">Laden</button>' +
@@ -575,7 +575,16 @@
             var f = fileInput.files && fileInput.files[0];
             if (!f) return;
             if (objectUrl) URL.revokeObjectURL(objectUrl);
-            objectUrl = URL.createObjectURL(f);
+            // Manche Systeme melden für m4a & Co. keinen Dateityp -> anhand der Endung setzen
+            var ext = (f.name.split(".").pop() || "").toLowerCase();
+            var mimes = {
+                m4a: "audio/mp4", mp4: "audio/mp4", aac: "audio/aac",
+                mp3: "audio/mpeg", wav: "audio/wav", ogg: "audio/ogg",
+                oga: "audio/ogg", opus: "audio/ogg", flac: "audio/flac",
+                weba: "audio/webm"
+            };
+            var blob = (!f.type && mimes[ext]) ? new Blob([f], { type: mimes[ext] }) : f;
+            objectUrl = URL.createObjectURL(blob);
             loadSource(objectUrl, f.name);
         });
 
