@@ -45,34 +45,34 @@
 </main>
 
 <script>
-  // Hier trägst du die Links ein: einfach zwischen die Anführungszeichen bei link schreiben,
-  // z. B. link: "https://www.google.com/maps/place/..." (Karte, Wikipedia-Artikel o. Ä. zum Ort).
+  // Die Links führen zum Ort in Google Maps. Zum Ändern einfach die Adresse bei link austauschen.
+  // Neue Einträge: eine Zeile { titel: "...", link: "..." }, kopieren und anpassen.
   // Bleibt link leer (""), steht der Titel ohne Link da.
   const nealfun = [
-    { titel: "Planeman", link: "example.com" },
-    { titel: "Multiroundabout", link: "" },
-    { titel: "Chickenchurch", link: "" },
-    { titel: "Traffic Light Tree", link: "" },
-    { titel: "Sinking Statues", link: "" },
-    { titel: "Carwash", link: "" },
-    { titel: "Floating Faucet", link: "" },
-    { titel: "Suspended Stairs", link: "" },
-    { titel: "Gigant Head", link: "" },
-    { titel: "Church on Road", link: "" },
-    { titel: "Dinosaur Walker", link: "" },
-    { titel: "Head in Wall", link: "" },
-    { titel: "Interesting Parking", link: "" },
-    { titel: "Gigant Chair", link: "" },
-    { titel: "Wall Parking", link: "" },
-    { titel: "Floating Baby", link: "" },
-    { titel: "Smallest Church", link: "" },
-    { titel: "Carhenge", link: "" },
-    { titel: "Miniature Convert", link: "" },
+    { titel: "Planeman", link: "https://www.google.com/maps/@-22.9980922,-47.0850743,598a,34.6y,213.17h,93.74t/data=!3m7!1e1!3m5!1sVEc9KpZCa799W6QijofJRg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3.735484827345175%26panoid%3DVEc9KpZCa799W6QijofJRg%26yaw%3D213.17394136724016!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Multiroundabout", link: "https://www.google.com/maps/@51.746245,-0.4732345,3a,70y,341.78h,1t/data=!3m8!1e1!3m6!1sAF1QipNtWFoMVvAc5CARFFQWRNuFujMyf0RmH1yIFasq!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fp%2FAF1QipNtWFoMVvAc5CARFFQWRNuFujMyf0RmH1yIFasq%3Dw900-h600-k-no-pi89-ya341.77718975676174-ro0-fo100!7i4096!8i2048?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Chickenchurch", link: "https://www.google.com/maps/@27.7932922,-82.790144,3a,15y,309.11h,95.66t/data=!3m7!1e1!3m5!1sHSyULPWYek96QIkNYlaBtQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-5.660038593567791%26panoid%3DHSyULPWYek96QIkNYlaBtQ%26yaw%3D309.11092996543067!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Traffic Light Tree", link: "https://www.google.de/maps/@51.5068621,-0.0107245,7a,75y,114.04h,97.91t/data=!3m7!1e1!3m5!1sFphgbFZ7tOxxVXNFfX6BIA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7.912978015526292%26panoid%3DFphgbFZ7tOxxVXNFfX6BIA%26yaw%3D114.04439933731918!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Sinking Statues", link: "https://www.google.com/maps/@51.101484,17.0293951,120a,45y,124.43h,85.32t/data=!3m7!1e1!3m5!1sEigfF764WkgycsyOdUG7Eg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D4.680000000000007%26panoid%3DEigfF764WkgycsyOdUG7Eg%26yaw%3D124.43!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Carwash", link: "https://www.google.com/maps/@33.4670703,-111.98798,361a,75y,91.42h,89.44t/data=!3m8!1e1!3m6!1sAF1QipOs0qUqxKN-NR4KTlLOKYuVjWC7rMK6XVTDWM7u!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fp%2FAF1QipOs0qUqxKN-NR4KTlLOKYuVjWC7rMK6XVTDWM7u%3Dw900-h600-k-no-pi0.5600000000000023-ya81.17192165374756-ro0-fo100!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Floating Faucet", link: "https://www.google.com/maps/@50.842468,2.9005096,24a,20.4y,86.93h,93.74t/data=!3m7!1e1!3m5!1sUw2dzJTmZJGu0BBauP2bUw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-3.74371061962691%26panoid%3DUw2dzJTmZJGu0BBauP2bUw%26yaw%3D86.93445454320913!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Suspended Stairs", link: "https://www.google.com/maps/@35.4780711,-97.514805,380a,15y,357.58h,104.14t/data=!3m7!1e1!3m5!1sSC-P2Pi5BFs4tCh7_HVkQA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-14.138203599165493%26panoid%3DSC-P2Pi5BFs4tCh7_HVkQA%26yaw%3D357.58111876802906!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Gigant Head", link: "https://www.google.de/maps/@18.2823827,-100.4482096,369a,75y,325.25h,99.4t/data=!3m7!1e1!3m5!1seHrU-oBxR-28EMGD3R1hog!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-9.402840865838371%26panoid%3DeHrU-oBxR-28EMGD3R1hog%26yaw%3D325.2531936666799!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Church on Road", link: "https://www.google.com/maps/@-8.2754384,-38.0330812,440a,82.3y,94.54h,105.5t/data=!3m7!1e1!3m5!1sQJHjjr95j6YF_KRspBR8TA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-15.5%26panoid%3DQJHjjr95j6YF_KRspBR8TA%26yaw%3D94.54!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Dinosaur Walker", link: "https://www.google.com/maps/@43.8863624,-101.1312232,710a,15y,323.07h,89.8t/data=!3m7!1e1!3m5!1sBvFTedRlAaP-iSq8y5sNLw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0.20232123366685073%26panoid%3DBvFTedRlAaP-iSq8y5sNLw%26yaw%3D323.07401016027467!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Head in Wall", link: "https://www.google.com/maps/@34.0494257,-118.2607293,3a,89y,0.27h,87.3t/data=!3m8!1e1!3m6!1sAF1QipPl-CSlssOWhaSYNA5O27dbdYN_vJl2VvQaauYJ!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fp%2FAF1QipPl-CSlssOWhaSYNA5O27dbdYN_vJl2VvQaauYJ%3Dw900-h600-k-no-pi2.700000000000003-ya0.27-ro0-fo100!7i7776!8i3888?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Interesting Parking", link: "https://www.google.com/maps/@36.6528116,-97.3440439,302a,15y,25.1h,91.16t/data=!3m8!1e1!3m6!1sCIABIhCFHd90xCEhxCGluLZP1zSO!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U8Jnn1z3fto12R1PNh0Zt3Ev6TYDNuqObISSqGSCtlvFJ52nhTyQk90fK_1TIBgOjoYgfy38YW80B_8nR-fRRU1m470J13_7Wtybb0-OgSFzQxTJ4j-ffLLGeTe8u4N0IbPOpwd05emwII%3Dw900-h600-k-no-pi-1.1599999999999966-ya261.8455291748047-ro0-fo100!7i7680!8i3840?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Gigant Chair", link: "https://www.google.com/maps/@39.2998142,-87.9909211,199a,42.9y,306.83h,97.23t/data=!3m7!1e1!3m5!1s1_I2Puz8IFFi2wZjGOWR_A!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-7.229299992642652%26panoid%3D1_I2Puz8IFFi2wZjGOWR_A%26yaw%3D306.8270108000734!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Wall Parking", link: "https://www.google.com/maps/@52.0693386,4.3138596,2a,48.3y,180.54h,110.9t/data=!3m7!1e1!3m5!1s5ufzCSnEfMU55K6l0uGuLA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-20.897414252704664%26panoid%3D5ufzCSnEfMU55K6l0uGuLA%26yaw%3D180.5418388515801!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Floating Baby", link: "https://www.google.com/maps/@1.2805074,103.8623109,11a,17.5y,249.75h,96.11t/data=!3m7!1e1!3m5!1sPw0hyI2YH6NInarP4jzdQQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-6.1131572076706675%26panoid%3DPw0hyI2YH6NInarP4jzdQQ%26yaw%3D249.74784153110616!7i13312!8i6656?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Smallest Church", link: "https://www.google.com/maps/@43.098992,-75.6374132,132a,15y,2.75h,87.48t/data=!3m7!1e1!3m5!1s6P1kI4kcnYDP1d5slBvcJQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2.5183611189987403%26panoid%3D6P1kI4kcnYDP1d5slBvcJQ%26yaw%3D2.7503119338221973!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Carhenge", link: "https://www.google.com/maps/@42.1422668,-102.8579141,3a,63.7y,42.47h,104.82t/data=!3m8!1e1!3m6!1sAF1QipNc5RUODw6j5C8coxUkSCxi2k6xvG6BmBXsu7kT!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fp%2FAF1QipNc5RUODw6j5C8coxUkSCxi2k6xvG6BmBXsu7kT%3Dw900-h600-k-no-pi-14.819999999999993-ya132.47-ro0-fo100!7i8704!8i4352?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
+    { titel: "Miniature Concert", link: "https://www.google.com/maps/@53.5436718,9.9894078,2a,75y,171.41h,91.64t/data=!3m7!1e1!3m5!1sVKeGJwt05f0AAAQ0Ffv4yg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1.6400000000000006%26panoid%3DVKeGJwt05f0AAAQ0Ffv4yg%26yaw%3D171.41!7i13000!8i6500?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D" },
   ];
 
   document.getElementById("neal").innerHTML = nealfun.map(b => `
     <li>${b.link
-      ? `<a href="${b.link}" target="_blank" rel="noopener">${b.titel}</a>`
+      ? `<a href="${b.link.replace(/&/g, "&amp;")}" target="_blank" rel="noopener">${b.titel}</a>`
       : `<span class="leer">${b.titel}</span>`}</li>`).join("");
 </script>
 </body>
