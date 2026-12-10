@@ -16,9 +16,9 @@
   }
 
   body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
-  .top { max-width: 960px; margin: 0 auto; padding: 16px 20px 0; box-sizing: border-box; }
-  .top a { color: var(--accent); text-decoration: none; font-weight: 600; }
-  .top a:hover { text-decoration: underline; }
+  .wiki { margin: 0 0 8px; }
+  .wiki a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .wiki a:hover { text-decoration: underline; }
   main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
   h1 { font-size: 2.2rem; margin: 0 0 8px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; margin-top: 24px; }
@@ -48,7 +48,6 @@
 </style>
 </head>
 <body>
-<div class="top"><a href="wiki.html">For more information check our wiki</a></div>
 <main id="app"></main>
 
 <script>
@@ -200,7 +199,9 @@
   // Ordneransicht: Bilder eines Ordners
   function zeigeInhalt(name) {
     document.title = name + " – Bilder";
-    app.innerHTML = `
+    const wikiLink = name === "NealFun"
+      ? `<p class="wiki"><a href="wiki.html">For more information check our wiki</a></p>` : "";
+    app.innerHTML = wikiLink + `
       <a class="back" href="#">‹ Alle Ordner</a>
       <h1>${name}</h1>
       <p>Klick auf eine Vorschau, um ans Bild zu kommen.</p>
